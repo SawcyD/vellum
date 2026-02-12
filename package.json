@@ -1,0 +1,55 @@
+{
+  "name": "@rbxts/vellum",
+  "version": "1.0.0",
+  "description": "Type-safe DataStore persistence layer with session locking, auto-save, migrations, and Wispr replication.",
+  "main": "out/init.lua",
+  "scripts": {
+    "build": "rbxtsc",
+    "watch": "rbxtsc -w",
+    "lint": "eslint src --ext .ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "roblox",
+    "roblox-ts",
+    "datastore",
+    "persistence",
+    "session-locking",
+    "wispr"
+  ],
+  "author": "Sawcy",
+  "license": "ISC",
+  "types": "out/index.d.ts",
+  "files": [
+    "out",
+    "!**/*.tsbuildinfo"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SawcyD/vellum.git"
+  },
+  "peerDependencies": {
+    "@rbxts/wispr": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@rbxts/compiler-types": "^3.0.0-types.0",
+    "@rbxts/types": "^1.0.907",
+    "@typescript-eslint/eslint-plugin": "^8.55.0",
+    "@typescript-eslint/parser": "^8.55.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-roblox-ts": "^1.3.1",
+    "prettier": "^3.8.1",
+    "roblox-ts": "^3.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@rbxts/services": "^1.6.0",
+    "@rbxts/t": "^3.2.1",
+    "@rbxts/wispr": "^1.0.39"
+  }
+}
